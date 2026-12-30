@@ -2,6 +2,12 @@
 
 Notable user-facing changes to Spectrum. The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [1.1]
+
+### Added
+- Full support for UTF-8 paths (including Cyrillic and etc)
+- New material library replacement for AMD MaterialX Library
+
 ## [1.0]
 
 ### Added
